@@ -1,0 +1,4 @@
+Movie: Baahubali 2 | Region: Chennai | Theatre: Sathyam | SeatType: Normal - ?150 | Seats: [D4, C4] | Date: 2025-11-03 | Total: ?300
+Movie: Baahubali 2 | Region: Chennai | Theatre: Sathyam | Seat Type: Normal - ?150 | Seats: [A4, A6, A5] | Date: 2025-11-03 | Total: ?450
+Movie: Baahubali 2 | Region: Chennai | Theatre: PVR Velachery | Seat Type: VIP - ?400 | Seats: [A1, A2, A3, A4, A5, A6, A7, A8] | Date: 2025-11-03 | Total: ?3200
+Movie: Dude | Region: Chennai | Theatre: Sathyam | Seat Type: Normal - ?150 | Seats: [B1, A1, C1] | Date: 2025-11-05 | Total: ?450

@@ -1,0 +1,13 @@
+Movie: Baahubali 2 | Region: Bengaluru | Theatre: INOX Lido | Time: 4:00 PM | Seats: 7
+Movie: Baahubali 2 | Region: Chennai | Theatre: AGS Cinemas | Time: 10:00 AM | Seats: 5
+Movie: Kantara | Region: Chennai | Theatre: AGS Cinemas | Time: 10:00 AM | Seats: 2
+Movie: Baahubali 2 | Region: Chennai | Theatre: AGS Navalur | Seats: 1 | Date: 2025-11-02
+Movie: Lik | Region: Chennai | Theatre: INOX | Seats: 1 | Date: 2025-11-02
+Movie: Baahubali 2 | Region: Chennai | Theatre: INOX | Seat Type: Premium - ?250 | Seats: 5 | Date: 2025-11-02 | Total: ?1250
+Movie: Baahubali 2 | Region: Chennai | Theatre: PVR Velachery | Seat Type: Premium - ?250 | Seats: 5 | Date: 2025-11-02 | Total: ?1250
+Movie: Baahubali 2 | Region: Chennai | Theatre: AGS Navalur | Seat Type: Normal - ?150 | Seats: 1 | Date: 2025-11-02 | Total: ?150
+Movie: Dude | Region: Chennai | Theatre: INOX | Seat Type: Normal - ?150 | Seats: 1 | Date: 2025-11-02 | Total: ?150
+Movie: Baahubali 2 | Region: Chennai | Theatre: Sathyam | Seat Type: Normal - ?150 | Seats: [A10, A1, A2, A3, A4] | Date: 2025-11-02 | Total: ?750
+Movie: Baahubali 2 | Region: Bengaluru | Theatre: PVR Orion | Seat Type: Normal - ?150 | Seats: [A4, B4, C4, D4, E4] | Date: 2025-11-02 | Total: ?750
+Movie: Baahubali 2 | Region: Bengaluru | Theatre: Urvashi | Seat Type: Normal - ?150 | Seats: [A1, A2, A3] | Date: 2025-11-02 | Total: ?450
+Movie: Lik | Region: Chennai | Theatre: Escape | Seat Type: Premium - ?250 | Seats: [A1, A2, A3, B1, B2, B3] | Date: 2025-11-02 | Total: ?1500
